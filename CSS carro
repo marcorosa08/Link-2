@@ -1,0 +1,228 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f8f9fa;
+  color: #333333;
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s; 
+}
+
+
+body.dark-theme {
+  background-color: #121212;
+  color: #f8f9fa;
+}
+
+body.dark-theme header {
+  background-color: #1a1a1a;
+}
+
+body.dark-theme .car-card {
+  background-color: #1e1e1e;
+  border-color: #333333;
+}
+
+body.dark-theme footer {
+  background-color: #1a1a1a;
+}
+
+
+header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #1a365d; 
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+body.dark-theme header h1 {
+  color: #63b3ed;
+}
+
+nav {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4a5568;
+  padding: 0.5rem 1rem;
+  transition: color 0.2s, background-color 0.2s;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  color: #1a365d;
+  background-color: #edf2f7;
+}
+
+body.dark-theme nav a {
+  color: #e2e8f0;
+}
+
+body.dark-theme nav a:hover {
+  color: #63b3ed;
+  background-color: #2d3748;
+}
+
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+section {
+  margin-bottom: 4rem;
+  scroll-margin-top: 100px; 
+}
+
+section h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 2rem;
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #3182ce;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+body.dark-theme section h2 {
+  color: #edf2f7;
+  border-bottom-color: #63b3ed;
+}
+
+
+section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  section h2 {
+    grid-column: span 2; 
+  }
+}
+
+
+.carshop-image {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  padding-bottom: 1.5rem;
+}
+
+.carshop-image:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+img.carshop-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover; 
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0;
+  border-radius: 12px 12px 0 0;
+}
+
+body.dark-theme .carshop-image {
+  background-color: #1e1e1e;
+  border-color: #2d3748;
+}
+
+
+.carshop-image h4 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  padding: 1.5rem 1.5rem 0.5rem 1.5rem;
+  color: #2d3748;
+}
+
+body.dark-theme .carshop-image h4 {
+  color: #e2e8f0;
+}
+
+.carshop-image p {
+  padding: 0 1.5rem;
+  color: #718096;
+  font-size: 0.95rem;
+}
+
+body.dark-theme .carshop-image p {
+  color: #a0aec0;
+}
+
+
+.price {
+  color: #e53e3e; 
+  font-weight: 600;
+  font-size: 1.35rem;
+}
+
+body.dark-theme .price {
+  color: #fc8181;
+}
+
+
+footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  padding: 3rem 1rem;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+body.dark-theme footer {
+  background-color: #1a1a1a;
+  border-top-color: #2d3748;
+}
+
+footer p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+.cta {
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  background-color: #dd6b20; 
+  color: #ffffff;
+  text-decoration: none;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(221, 107, 32, 0.4);
+  transition: background-color 0.2s, transform

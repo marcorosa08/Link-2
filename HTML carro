@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent-Car | Aluguel de Veículos</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <h1>Rent-Car</h1>
+    <nav>
+      <a href="#Sedan">🚗 Sedan</a> | 
+      <a href="#SUV">🚙 SUV</a> |
+      <a href="#Hatches">🚗 Hatches</a> 
+    </nav>
+  </header>
+
+  <main>
+    <section id="Sedan">
+      <h2>🚗 Sedans</h2>
+      <div class="carshop-image">
+        <img src="sedan_compacto.jpg" alt="Sedan Compacto" class="carshop-image">
+        <h4>Sedans Compactos: <span class="price">R$3,00</span> por quilômetro</h4>
+        <p>Exemplos: Honda Civic, Toyota Corolla, Ford Focus.</p>
+      </div>
+      <div class="carshop-image">
+        <img src="sedan_medio.jpg" alt="Sedan Médio" class="carshop-image">
+        <h4>Sedans Médios: <span class="price">R$4,00</span> por quilômetro</h4>
+        <p>Exemplos: Toyota Camry, Honda Accord, Ford Fusion.</p>
+      </div>
+    </section>
+
+    <section id="SUV">
+      <h2>🚙 SUVs</h2>
+      <div class="carshop-image">
+        <img src="suv_compacto.jpg" alt="SUV Compacto" class="carshop-image">
+        <h4>SUVs Compactos: <span class="price">R$5,00</span> por quilômetro</h4>
+        <p>Exemplos: Jeep Renegade, Hyundai Creta, Volkswagen T-Cross.</p>
+      </div>
+      <div class="carshop-image">
+        <img src="suv_luxo.jpg" alt="SUV de Luxo" class="carshop-image">
+        <h4>SUVs de Luxo: <span class="price">R$8,00</span> por quilômetro</h4>
+        <p>Exemplos: BMW X5, Volvo XC90, Porsche Cayenne.</p>
+      </div>
+    </section>
+
+    <section id="Hatches">
+      <h2>🚗 Hatches</h2>
+      <div class="carshop-image">
+        <img src="hatch_economico.jpg" alt="Hatch Econômico" class="carshop-image">
+        <h4>Hatches Econômicos: <span class="price">R$2,00</span> por quilômetro</h4>
+        <p>Exemplos: Chevrolet Onix, Hyundai HB20, Volkswagen Polo.</p>
+      </div>
+      <div class="carshop-image">
+        <img src="hatch_esportivo.jpg" alt="Hatch Esportivo" class="carshop-image">
+        <h4>Hatches Esportivos: <span class="price">R$4,50</span> por quilômetro</h4>
+        <p>Exemplos: Renault Sandero R.S., Suzuki Swift Sport.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Assim que decidir o veículo ideal, clique abaixo para fazer a sua reserva:</p>
+    <a href="https://replit.com/@MARCOANTONIO271/pedido-carro target="_blank" class="cta">Fazer Reserva</a>
+    <button onclick="toggleTheme()">Alterar Tema</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
